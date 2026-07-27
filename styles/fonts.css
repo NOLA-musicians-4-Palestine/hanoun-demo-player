@@ -1,0 +1,9 @@
+/* woff2 first: browsers take the first format they support, and every current
+   browser supports both — listing ttf first makes them fetch the larger file. */
+@font-face {
+  font-family: "GaramondPremrPro-Bd";
+  src:
+    url("/fonts/garamond-bold.woff2") format("woff2"),
+    url("/fonts/garamond-bold.ttf") format("truetype");
+  font-display: swap;
+}

@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@plugin "tailwind-scrollbar";
+
+@theme {
+  --breakpoint-full-content: 1024px;
+  --breakpoint-side-player: 1452px;
+}
+
+/* ponytail: v4 defaults borders to currentColor; keep the v3 gray. */
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+}
+
+html {
+  font-family: "GaramondPremrPro-Bd";
+}
+
+:root {
+  --menu-height: 50px;
+  --panel-width: 714px;
+  --player-height: 65px;
+}
+
+svg a {
+  color: rgb(243, 234, 217);
+  fill: rgb(243, 234, 217);
+  text-decoration: underline;
+}
+
+svg a:visited {
+  color: rgb(243, 234, 217);
+  fill: rgb(243, 234, 217);
+}
+
+svg a.playable {
+  color: rgb(207, 179, 128);
+  fill: rgb(207, 179, 128);
+  text-decoration: none;
+}
+
+svg a.playable:hover {
+  text-decoration: underline;
+}
