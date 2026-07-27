@@ -11,6 +11,9 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    # GITHUB_TOKEN defaults to read-only; pushing the gh-pages branch needs write.
+    permissions:
+      contents: write
     steps:
       - name: Checkout code
         uses: actions/checkout@v5
