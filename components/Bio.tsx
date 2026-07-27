@@ -1,3 +1,4 @@
+import { asset } from "@demo-player/components/asset"
 import BackIcon from "./BackIcon"
 
 const musicians = [
@@ -46,7 +47,7 @@ const Bio = () => {
           <span className='text-2xl font-bold text-center'>
             Hanoun Brass Band — <em>From New Orleans to Palestine</em>
           </span>
-          <img src='/img/press-photo.webp' className='w-full py-4' />
+          <img src={asset("img/press-photo.webp")} className='w-full py-4' />
         </div>
         <p className='pb-3'>
           On January 6th, 2024, working musicians and hundreds of New Orleans community members commandeered the route
@@ -62,7 +63,7 @@ const Bio = () => {
           solidarity. Together, they led a vibrant “right of return” parade last Lundi Gras, bringing Palestinian and
           Arabic music, culture, and a spirit of resistance to Mardi Gras.
         </p>
-        <img src='/img/studio.webp' className='float-right w-2/3 max-w-96 pl-4 pb-2' />
+        <img src={asset("img/studio.webp")} className='float-right w-2/3 max-w-96 pl-4 pb-2' />
         <p className='pb-3'>
           On March 20th, 2026, Hanoun Brass Band released their debut album,{" "}
           <strong>
@@ -82,7 +83,7 @@ const Bio = () => {
           and Kofia’s “Leve Palestina,” which declares an unwavering solidarity with Palestinian liberation and an
           unapologetic rejection of Zionism.
         </p>
-        <img src='/img/band.webp' className='clear-both w-full py-4' />
+        <img src={asset("img/band.webp")} className='clear-both w-full py-4' />
         <p className='pb-3'>
           Playing their renditions of these songs, the group has spent the last two years supporting protests, crashing
           parades and festivals, fundraising for Palestinian groups locally and abroad, and infusing joyous and

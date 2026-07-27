@@ -1,3 +1,4 @@
+import { asset } from "@demo-player/components/asset"
 import { useCallback, useEffect, useState, useMemo, createContext, useContext, useRef, ReactNode } from "react"
 
 interface BaseTrack {
@@ -14,24 +15,34 @@ export interface Track extends BaseTrack {
 // Titles as published on Bandcamp. The spaces inside each title are U+00A0
 // (non-breaking) so words never split across lines; keep them when editing.
 const baseTracks: BaseTrack[] = [
-  { name: "Ana Dammi Falastini", arabicName: "انا دمي فلسطيني", url: "/audio/ana_dammi_falastini.webm", duration: 345 },
-  { name: "Shamaali / Ya Tal‘aeen", arabicName: "شمالي / يا طالعين", url: "/audio/tarweedeh.webm", duration: 247 },
+  {
+    name: "Ana Dammi Falastini",
+    arabicName: "انا دمي فلسطيني",
+    url: asset("audio/ana_dammi_falastini.webm"),
+    duration: 345,
+  },
+  {
+    name: "Shamaali / Ya Tal‘aeen",
+    arabicName: "شمالي / يا طالعين",
+    url: asset("audio/tarweedeh.webm"),
+    duration: 247,
+  },
   {
     name: "Ya Habibi Koullama / Chirak",
     arabicName: "يا حبيبي كلما / شيراك",
-    url: "/audio/bil_afrah.webm",
+    url: asset("audio/bil_afrah.webm"),
     duration: 337,
   },
   {
     name: "Ya Zareef / Del‘aouna / Wein ‘A Ramallah",
     arabicName: "ياظريف / دلعونة / وين ع رام الله",
-    url: "/audio/folk_medley.webm",
+    url: asset("audio/folk_medley.webm"),
     duration: 425,
   },
-  { name: "Zeina", arabicName: "زينة", url: "/audio/zeina.webm", duration: 307 },
-  { name: "Bahlam Beek", arabicName: "بحلم بيك", url: "/audio/bahlam_beek.webm", duration: 345 },
-  { name: "Enta 'Omri", arabicName: "إنت عمري", url: "/audio/enta_omry.webm", duration: 255 },
-  { name: "Leve Palestina", arabicName: "تحيا فلسطين", url: "/audio/leve_palestina.webm", duration: 347 },
+  { name: "Zeina", arabicName: "زينة", url: asset("audio/zeina.webm"), duration: 307 },
+  { name: "Bahlam Beek", arabicName: "بحلم بيك", url: asset("audio/bahlam_beek.webm"), duration: 345 },
+  { name: "Enta 'Omri", arabicName: "إنت عمري", url: asset("audio/enta_omry.webm"), duration: 255 },
+  { name: "Leve Palestina", arabicName: "تحيا فلسطين", url: asset("audio/leve_palestina.webm"), duration: 347 },
 ]
 
 export type AudioContextType = {

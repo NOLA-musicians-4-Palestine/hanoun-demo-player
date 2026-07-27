@@ -1,3 +1,4 @@
+import { asset } from "@demo-player/components/asset"
 import { useAudioContext, type Track } from "@demo-player/components/useAudioContext"
 import dateFormat from "dateformat"
 import { useRef, useEffect, useState, useMemo, useCallback } from "react"
@@ -174,7 +175,7 @@ export const PlayControls = () => {
         <div className='pt-8'>{playing ? prettyTime(position) : null}</div>
         <div className='flex space-x-3 p-2'>
           <button onClick={onPrev} className='focus:outline-hidden'>
-            <SVG className='w-4 h-4 fill-neutral-900 hover:fill-neutral-200' src='/img/prev.svg' />
+            <SVG className='w-4 h-4 fill-neutral-900 hover:fill-neutral-200' src={asset("img/prev.svg")} />
           </button>
           <button
             onClick={onToggle}
@@ -182,11 +183,11 @@ export const PlayControls = () => {
           >
             <SVG
               className='w-5 h-5 fill-neutral-900 group-hover:fill-neutral-200 stroke-neutral-200 group-hover:stroke-neutral-900'
-              src={!playing || paused ? "/img/play.svg" : "/img/pause.svg"}
+              src={!playing || paused ? asset("img/play.svg") : asset("img/pause.svg")}
             />
           </button>
           <button onClick={onNext} className='focus:outline-hidden'>
-            <SVG className='w-4 h-4 fill-neutral-900 hover:fill-neutral-200' src='/img/next.svg' />
+            <SVG className='w-4 h-4 fill-neutral-900 hover:fill-neutral-200' src={asset("img/next.svg")} />
           </button>
         </div>
         <div className='pt-8'>{playing ? prettyTime(playing.duration) : null}</div>

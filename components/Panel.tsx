@@ -1,3 +1,4 @@
+import { asset } from "@demo-player/components/asset"
 import Player, { PlayControls } from "@demo-player/components/Player"
 import Bio from "@demo-player/components/Bio"
 import Media from "@demo-player/components/Media"
@@ -173,7 +174,7 @@ const Panel = () => {
   return (
     <div className='grid h-screen'>
       <div
-        style={{ ...style, backgroundImage: "url(/img/bg.jpg)" }}
+        style={{ ...style, backgroundImage: `url(${asset("img/bg.jpg")})` }}
         className='row-span-1 col-start-1 col-span-1 bg-cover blur-sm z-0 w-full h-full'
       ></div>
       <div
@@ -182,7 +183,7 @@ const Panel = () => {
       >
         <div className='w-[100vw] full-content:w-[var(--panel-width)] bg-black'>
           <img
-            src='/img/main.webp'
+            src={asset("img/main.webp")}
             className='rounded-t-xl object-contain w-screen full-content:w-[var(--panel-width)] max-h-[70vh]'
           />
           <PlayControls />
