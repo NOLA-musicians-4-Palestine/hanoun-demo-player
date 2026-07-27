@@ -174,19 +174,19 @@ export const PlayControls = () => {
       <div className='flex justify-between text-xs font-semibold px-4 py-0.5'>
         <div className='pt-8'>{playing ? prettyTime(position) : null}</div>
         <div className='flex space-x-3 p-2'>
-          <button onClick={onPrev} className='focus:outline-hidden'>
+          <button onClick={onPrev} className='cursor-pointer focus:outline-hidden'>
             <SVG className='w-4 h-4 fill-neutral-900 hover:fill-neutral-200' src={asset("img/prev.svg")} />
           </button>
           <button
             onClick={onToggle}
-            className='group rounded-full w-8 h-8 flex items-center justify-center pl-0.5 ring-2 ring-gray-100 focus:outline-hidden hover:bg-neutral-200'
+            className='cursor-pointer group rounded-full w-8 h-8 flex items-center justify-center pl-0.5 ring-2 ring-gray-100 focus:outline-hidden hover:bg-neutral-200'
           >
             <SVG
               className='w-5 h-5 fill-neutral-900 group-hover:fill-neutral-200 stroke-neutral-200 group-hover:stroke-neutral-900'
               src={!playing || paused ? asset("img/play.svg") : asset("img/pause.svg")}
             />
           </button>
-          <button onClick={onNext} className='focus:outline-hidden'>
+          <button onClick={onNext} className='cursor-pointer focus:outline-hidden'>
             <SVG className='w-4 h-4 fill-neutral-900 hover:fill-neutral-200' src={asset("img/next.svg")} />
           </button>
         </div>
@@ -217,7 +217,7 @@ const Player = () => {
           </div>
         </div>
         <div className='bg-white p-2 text-black justify-center flex rounded-b-xl hover:bg-neutral-200'>
-          <button onClick={() => (location.hash = "")} className='w-full h-full'>
+          <button onClick={() => (location.hash = "")} className='cursor-pointer w-full h-full'>
             <BackIcon /> Back
           </button>
         </div>

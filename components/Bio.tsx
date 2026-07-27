@@ -120,7 +120,7 @@ const Bio = () => {
         </div>
       </div>
       <div className='bg-white p-2 text-black justify-center flex rounded-b-xl hover:bg-neutral-200'>
-        <button onClick={() => (location.hash = "")} className='w-full h-full'>
+        <button onClick={() => (location.hash = "")} className='cursor-pointer w-full h-full'>
           <BackIcon /> Back
         </button>
       </div>

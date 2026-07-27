@@ -111,7 +111,7 @@ const Main = () => {
             onClick={() => {
               location.hash = "biography"
             }}
-            className='flex w-full h-full'
+            className='cursor-pointer flex w-full h-full'
           >
             <BioIcon /> <span className='pt-1'>Press Release</span>
           </button>
@@ -119,7 +119,7 @@ const Main = () => {
       </div>
       <div className='bg-white p-3 grid pl-12 border-b hover:bg-neutral-200'>
         <span className='text-black text-2xl'>
-          <button onClick={() => (location.hash = "player")} className='flex w-full h-full'>
+          <button onClick={() => (location.hash = "player")} className='cursor-pointer flex w-full h-full'>
             <PlayIcon /> <span className='pt-1'>Listen</span>
           </button>
         </span>
@@ -130,7 +130,7 @@ const Main = () => {
             onClick={() => {
               location.hash = "media"
             }}
-            className='flex w-full h-full'
+            className='cursor-pointer flex w-full h-full'
           >
             <MediaIcon /> <span className='pt-1'>Press &amp; Live Videos</span>
           </button>
@@ -140,7 +140,7 @@ const Main = () => {
         <span className='text-black text-2xl'>
           <a
             href='https://www.youtube.com/watch?v=byQ7HqHa4Sc'
-            className='flex w-full h-full'
+            className='cursor-pointer flex w-full h-full'
             target='_blank'
             rel='noreferrer'
           >
@@ -152,7 +152,7 @@ const Main = () => {
         <span className='text-black text-2xl'>
           <a
             href='https://www.instagram.com/nolamusicians4palestine/'
-            className='flex w-full h-full'
+            className='cursor-pointer flex w-full h-full'
             target='_blank'
             rel='noreferrer'
           >
